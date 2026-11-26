@@ -120,9 +120,6 @@ AEM Content AI Search is an [!DNL AEM] Core Component that lets visitors search 
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->Generative search capabilities are purchased separately via an AI SKU. Contact your Adobe sales representative to enable it for your account.
 
 ### Prerequisites {#gensearch-prerequisites}
 
